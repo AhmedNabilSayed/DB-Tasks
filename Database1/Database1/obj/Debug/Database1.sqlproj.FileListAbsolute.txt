@@ -1,0 +1,10 @@
+F:\SQL Store\Database1\Database1\bin\Debug\Database1.dacpac
+F:\SQL Store\Database1\Database1\bin\Debug\Database1.dll
+F:\SQL Store\Database1\Database1\bin\Debug\Database1.pdb
+F:\SQL Store\Database1\Database1\obj\Debug\Database1.sqlproj.AssemblyReference.cache
+F:\SQL Store\Database1\Database1\obj\Debug\Database1.dll
+F:\SQL Store\Database1\Database1\obj\Debug\Database1.pdb
+F:\SQL Store\Database1\Database1\obj\Debug\Model.xml
+F:\SQL Store\Database1\Database1\obj\Debug\refactor.xml
+F:\SQL Store\Database1\Database1\obj\Debug\postdeploy.sql
+F:\SQL Store\Database1\Database1\obj\Debug\predeploy.sql

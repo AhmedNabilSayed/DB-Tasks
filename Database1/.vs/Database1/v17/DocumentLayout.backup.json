@@ -1,0 +1,115 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\SQL Store\\Database1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{17B6FCC7-6FC1-4B97-83AD-4B025D3BB482}|Database1\\Database1.sqlproj|F:\\SQL Store\\Database1\\Database1\\Circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17B6FCC7-6FC1-4B97-83AD-4B025D3BB482}|Database1\\Database1.sqlproj|solutionrelative:Database1\\Circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Database1||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17B6FCC7-6FC1-4B97-83AD-4B025D3BB482}|Database1\\Database1.sqlproj|F:\\SQL Store\\Database1\\Database1\\Sum2Int.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17B6FCC7-6FC1-4B97-83AD-4B025D3BB482}|Database1\\Database1.sqlproj|solutionrelative:Database1\\Sum2Int.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17B6FCC7-6FC1-4B97-83AD-4B025D3BB482}|Database1\\Database1.sqlproj|F:\\SQL Store\\Database1\\Database1\\Database1.sqlproj||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|095629fd-033b-4016-b7f4-86e02165f0bb",
+      "RelativeMoniker": "D:0:0:{17B6FCC7-6FC1-4B97-83AD-4B025D3BB482}|Database1\\Database1.sqlproj|solutionrelative:Database1\\Database1.sqlproj||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|095629fd-033b-4016-b7f4-86e02165f0bb"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Circle.cs",
+              "DocumentMoniker": "F:\\SQL Store\\Database1\\Database1\\Circle.cs",
+              "RelativeDocumentMoniker": "Database1\\Circle.cs",
+              "ToolTip": "F:\\SQL Store\\Database1\\Database1\\Circle.cs",
+              "RelativeToolTip": "Database1\\Circle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T19:40:13.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Database1",
+              "DocumentMoniker": "F:\\SQL Store\\Database1\\Database1\\Database1.sqlproj",
+              "RelativeDocumentMoniker": "Database1\\Database1.sqlproj",
+              "ToolTip": "F:\\SQL Store\\Database1\\Database1\\Database1.sqlproj",
+              "RelativeToolTip": "Database1\\Database1.sqlproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-20T19:14:13.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{007a3a6b-b5b2-454d-a2bd-cf929f989be2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Sum2Int.cs",
+              "DocumentMoniker": "F:\\SQL Store\\Database1\\Database1\\Sum2Int.cs",
+              "RelativeDocumentMoniker": "Database1\\Sum2Int.cs",
+              "ToolTip": "F:\\SQL Store\\Database1\\Database1\\Sum2Int.cs",
+              "RelativeToolTip": "Database1\\Sum2Int.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwBMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T18:48:07.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{5e929736-0e81-4d52-a78e-546a1649faca}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
